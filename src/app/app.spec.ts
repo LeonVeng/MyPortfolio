@@ -52,7 +52,7 @@ describe('App', () => {
     expect(compiled.textContent).toContain('P10 — Your Car Your Way');
 
     // Vérification des informations de contact
-    expect(compiled.textContent).toContain('veng.leon@gmail.com');
+    expect(compiled.textContent).toContain('chouteau.leang@yahoo.fr');
 
     // Vérification du footer et de la mention Vibe Coding
     const footerTech = compiled.querySelector('.footer-tech');
